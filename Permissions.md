@@ -12,3 +12,5 @@ Here you can find the permission list for the plugin:
 * `ultimateTickets.newTicketWarn`   Allows the player having this permission to be warned when a new ticket is posted
 * `ultimateTickets.viewall`   Permission to view all ticket's details
 * `ultimateTickets.commentOthers`   Permission to comment on other people's tickets
+* `ultimateTickets.reload`   Permission to reload the plugin's configuration
+* `ultimateTickets.viewInfo`   Permission to use /ticket version
