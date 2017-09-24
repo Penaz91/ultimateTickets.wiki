@@ -23,3 +23,5 @@ Here is a list of all commands you can use inside the server.
 * `/ticket search label <text>`   Lists all tickets with a certain label
 * `/ticket reopen <ID>`   Reopens a ticket
 * `/ticket cachemyname`   Forces the caching of your username and UUID, useful when you're presented with <UNKNOWN PLAYER> in certain fields that should contain your Nickname
+* `/ticket reload`   Reloads the plugin's configuration
+* `/ticket version`   Views the plugin's information
